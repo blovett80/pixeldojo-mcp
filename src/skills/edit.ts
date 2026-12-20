@@ -1,11 +1,11 @@
 /**
  * pixeldojo_edit — instruction-based image editing.
  *
- * Default routing: wan-2.7-image-edit (top Canvas edit model). Users can
- * override `model` from the edit-capable whitelist. Each model has slightly
- * different payload shape (image_urls vs image vs images, size vs
- * aspect_ratio), so the skill normalizes the user-facing input into the
- * model-specific body via a small adapter map.
+ * Default routing: wan-2.7-image-edit. Users can override `model` from the
+ * edit-capable whitelist. Each model has slightly different payload shape
+ * (image_urls vs image vs images, size vs aspect_ratio), so the skill
+ * normalizes the user-facing input into the model-specific body via a small
+ * adapter map.
  */
 import { z } from 'zod';
 import { pollJobUntilDoneOrHandoff } from '../poll.js';

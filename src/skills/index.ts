@@ -14,7 +14,6 @@ import { statusSkill } from './status.js';
 import { fromUrlSkill } from './from-url.js';
 import { filmSkill } from './film.js';
 import { videoSkill } from './video.js';
-import { episodeSkill } from './episode.js';
 import { adSkill } from './ad.js';
 import { campaignSkill } from './campaign.js';
 import { campaignStatusSkill } from './campaign-status.js';
@@ -47,13 +46,11 @@ export const ALL_SKILLS: ReadonlyArray<SkillModule<unknown>> = [
   campaignStatusSkill,
   filmSkill,
   videoSkill,
-  episodeSkill,
 ] as ReadonlyArray<SkillModule<unknown>>;
 
 export {
   filmSkill,
   videoSkill,
-  episodeSkill,
   generateSkill,
   editSkill,
   characterSkill,
@@ -123,7 +120,6 @@ export const TOOL_ANNOTATIONS: Record<string, Hints> = {
   pixeldojo_ad: render('Make video ad'),
   pixeldojo_campaign: render('Make product launch campaign'),
   pixeldojo_film: render('Make short film'),
-  pixeldojo_episode: render('Make faceless video'),
   pixeldojo_run_workflow: render('Run saved workflow'),
   pixeldojo_upload: render('Upload local file'),
   pixeldojo_save_workflow: { ...render('Save workflow'), destructiveHint: true },

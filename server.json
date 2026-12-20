@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "ai.pixeldojo/mcp",
   "title": "PixelDojo",
-  "description": "Generate images, video, audio and short films with 140+ AI models from any MCP client.",
-  "version": "0.16.3",
+  "description": "Make AI images, videos, music, ads and short films from any AI assistant.",
+  "version": "0.49.0",
   "websiteUrl": "https://pixeldojo.ai/skills",
   "repository": { "url": "https://github.com/blovett80/pixeldojo-mcp", "source": "github" },
   "icons": [{ "src": "https://pixeldojo.ai/pdlogo.png", "mimeType": "image/png", "sizes": ["1025x1025"] }],
@@ -14,7 +14,7 @@
     {
       "registryType": "npm",
       "identifier": "@pixeldojo/mcp",
-      "version": "0.16.3",
+      "version": "0.49.0",
       "runtimeHint": "npx",
       "transport": { "type": "stdio" },
       "environmentVariables": [
