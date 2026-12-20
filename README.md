@@ -5,6 +5,7 @@ Image, video, audio and film generation for any AI agent. One connection gives C
 - Hosted server: `https://pixeldojo.ai/mcp` (streamable HTTP, browser sign-in, no API key needed)
 - Local server: `npx -y @pixeldojo/mcp` (stdio, uses your API key)
 - Setup guides for every client: https://pixeldojo.ai/skills
+- [Pixel Dojo MCP on Glama](https://glama.ai/mcp/servers/blovett80/pixeldojo-mcp)
 
 ## What you can ask for
 
